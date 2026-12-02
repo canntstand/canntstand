@@ -24,30 +24,32 @@
     <td width="50%" valign="top">
       <h3>🇷🇺 Обо мне</h3>
       <p>
-        Я DevOps-инженер с бэкграундом в backend-разработке. Люблю глубоко разбираться в работе инфраструктуры. Довожу проекты от первого черновика до полной готовности в продакшене. Активно документирую свой опыт, исследую open-source решения и изучаю новые инструменты.
+        Занимаюсь фрилансом в сфере IT: работаю над инфраструктурными проектами, связанными с DevOps и системным администрированием, а также пишу технические статьи для личного блога и IT-компаний. Публикую материалы на Хабре и других площадках.
+      </p>
+      <p>
+        Веду <a href="https://t.me/my_tech_notes">Telegram-канал</a>, где рассказываю о реализованных проектах, разбираю технические решения и делюсь практическим опытом.
       </p>
       <ul>
-        <li>Пишу технические статьи.</li>
-        <li>Веду телеграм-канал, посвященный моему обучению.</li>
-        <li>Для структурирования данных веду Obsidian-хранилище по системе Zettelkasten.</li>
-        <li>Всегда открыт к общению: готов поделиться опытом или помочь с вашей инфраструктурной задачей.</li>
+        <li>Основные направления: автоматизация, контейнеризация, мониторинг и обслуживание серверов.</li>
+        <li>Открыт к сотрудничеству в сфере DevOps, системного администрирования и технического контента.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>🇬🇧 About Me</h3>
       <p>
-        I'm a DevOps Engineer with a background in backend development. I enjoy diving deep into infrastructure internals. I take systems from first draft to full production readiness. I actively document my experiences, explore open-source solutions, and learn new tools.
+        I work as a freelancer in IT, focusing on infrastructure projects related to DevOps and system administration. I also write technical articles for my personal blog and IT companies, publishing on Habr and other platforms.
+      </p>
+      <p>
+        I run a <a href="https://t.me/my_tech_notes">Telegram channel</a> where I share completed projects, explain technical decisions, and document practical experience.
       </p>
       <ul>
-        <li>I write technical articles.</li>
-        <li>I maintain a Telegram channel focused on my learning journey.</li>
-        <li>To structure my knowledge, I keep an Obsidian vault based on the Zettelkasten method.</li>
-        <li>Always open to connect: ready to share knowledge or help you solve your infrastructure challenges.</li>
+        <li>Main areas of focus: automation, containerization, monitoring, and server operations.</li>
+        <li>Open to collaboration in DevOps, system administration, and technical writing.</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <sub>💼 Open to DevOps / Infrastructure opportunities and freelance projects.</sub>
+  <sub>💼 Open to freelance DevOps / Infrastructure projects and technical writing opportunities.</sub>
 </div>
